@@ -1,0 +1,23 @@
+:root{color-scheme:light dark;--paper:#faf9f2;--ink:#163d33;--link:#105f40;--line:#c4d6cc;--wash:#e2f1df;--plum:#ffebdd}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 1.25rem;max-width:61rem;background:var(--paper);color:var(--ink);font:1.06rem/1.6 system-ui,sans-serif}
+a{color:var(--link);text-underline-offset:.21em}a:hover{text-decoration-thickness:2px}
+header,nav,.brand,footer,.intro{display:flex;align-items:center;gap:1.25rem}
+header,footer{flex-wrap:wrap;padding:1.5rem 0;justify-content:space-between}
+.brand,h1,h2{font-family:Georgia,serif;color:var(--ink);font-weight:700;line-height:1.12}
+.brand{gap:.75rem;font-size:1.28rem;text-decoration:none}
+img{border-radius:24%;height:auto}
+nav,footer{font-size:.97rem}
+nav a{padding:.5rem 0}nav [aria-current]{font-weight:700;text-decoration-thickness:2px}
+.intro,aside{padding:clamp(1.35rem,5vw,3rem);background:var(--plum);border-radius:2rem}
+.intro{justify-content:space-between;gap:2.5rem}.intro img{width:21%;transform:rotate(6deg)}
+.intro span{text-transform:uppercase;letter-spacing:.1em;font-size:.83rem;font-weight:700}
+h1{font-size:clamp(2.3rem,6.1vw,3.8rem);margin:.6rem 0 1rem;letter-spacing:-.04em}h2{font-size:1.75rem;margin:0 0 1rem;letter-spacing:-.02em}
+article{margin:2.75rem auto;max-width:43rem}aside{background:var(--wash);padding:1.8rem;margin-top:2.5rem}
+section{margin-bottom:2.25rem}p{margin:.6em 0 1em}.intro p,section p:last-child{margin-bottom:0}
+details{border-bottom:1px solid var(--line)}summary{padding:1.2rem .2rem;cursor:pointer;font-weight:650}summary::marker{color:var(--link)}
+details[open] summary{padding-bottom:.25rem}details p{padding-bottom:.5rem}
+.action{display:inline-block;padding:.8rem 1.45rem;background:#11583d;color:white;font-weight:650;border-radius:2rem;text-decoration:none}.action:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line)}footer span{margin-right:auto}
+@media(max-width:42rem){.intro img{display:none}header{gap:.5rem}nav{margin-left:.25rem}aside{padding:1.3rem}}
+@media(prefers-color-scheme:dark){:root{--paper:#101f1c;--ink:#f5f6e8;--link:#9feac6;--line:#39554a;--wash:#264839;--plum:#453326}}
